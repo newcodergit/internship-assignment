@@ -18,3 +18,15 @@ GitHub:
 - A cloud-based platform that hosts Git repositories.
 - Used for collaboration and remote storage.
 - Requires internet access for online features.
+
+
+Three Git Commands Learned
+
+1. git init
+   Initializes a new Git repository.
+
+2. git add .
+   Stages all files for the next commit.
+
+3. git commit -m "message"
+   Saves the staged changes with a commit message.
