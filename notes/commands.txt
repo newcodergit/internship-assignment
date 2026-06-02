@@ -1,0 +1,7 @@
+# My Top 5 Learnings
+
+1. Git helps track changes in files and projects.
+2. Linux commands make file and directory management easier.
+3. GitHub is used to store and share Git repositories online.
+4. Branches allow development of new features without affecting the main code.
+5. Commits create a history of changes that can be reviewed or restored later.
